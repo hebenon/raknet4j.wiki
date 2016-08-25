@@ -1,4 +1,4 @@
-Thanks to Oliver Skawronek (https://github.com/oliverskawronek) for providing this excellent tutorial.
+Thanks to Oliver Skawronek (https://github.com/oliverskawronek) for providing this excellent tutorial!
 
 # Clone raknet4j
 ```
